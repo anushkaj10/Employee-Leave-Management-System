@@ -1,0 +1,47 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Backend
+backend/target/
+
+# Eclipse and STS
+.settings/
+.classpath
+.project
+.factorypath
+.metadata/
+
+# IDE configuration
+.idea/
+.vscode/
+*.iml
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database configuration
+backend/src/main/resources/application.properties
+backend/src/main/resources/application.yml
+backend/src/main/resources/application.yaml
+
+# Postman
+backend/postman/
+backend/.postman/
+
+# Logs
+*.log
+logs/
+
+# Compressed files
+*.zip
+*.rar
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Unnecessary root lock file
+/package-lock.json
