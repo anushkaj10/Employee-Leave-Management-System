@@ -44,6 +44,13 @@ const MyLeaves = () => {
         variant: 'success'
     }));
 
+    // Clear consumed navigation state so refreshing the page does not re-show the toast
+    useEffect(() => {
+        if (location.state?.toastMessage) {
+            navigate(location.pathname, { replace: true, state: null });
+        }
+    }, [location.pathname, location.state, navigate]);
+
     // Load leaves whenever filters change
     useEffect(() => {
         let isMounted = true;

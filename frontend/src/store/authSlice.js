@@ -71,6 +71,7 @@ export const logoutUser = createAsyncThunk(
 
         } catch (error) {
             return rejectWithValue(
+                error.response?.data?.error ||
                 error.response?.data?.message ||
                 'Logout failed. Please try again.'
             );
